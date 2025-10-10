@@ -41,10 +41,6 @@ for (let i = 0; i < icons.length; i++) {
     icons[i].addEventListener("mouseout", flipIcon(i));
 }
 
-for (let i = 0; i < links.length; i++) {
-    links[i].target = "_blank";
-}
-
 topSlider.addEventListener("input", adjustTopHeight());
 bottomSlider.addEventListener("input", adjustBottomHeight());
 resetButton.addEventListener("click", resetHeights());

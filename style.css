@@ -21,11 +21,12 @@
 
 body {
     font-family: "Franklin Gothic Book";
+    overflow-y: scroll;
 }
 
 span {
-    font-family: "Tahoma";
-    font-size: 14px;
+    /*font-family: "Tahoma";*/
+    font-size: 15px;
 }
 
 a {
@@ -88,6 +89,7 @@ td:not(#header_top) {
 }
 
 #left_text_1 {
+    margin-top: -8px;
     max-width: 362px;
 }
 
@@ -170,5 +172,5 @@ td:not(#header_top) {
 }
 
 #encouragement {
-    font-size: 13px;
+    font-size: 15px;
 }
